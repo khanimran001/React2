@@ -1,16 +1,72 @@
-# React + Vite
+# React Contact Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Contact Page built with React.js using reusable components and CSS Modules.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable Button Component
+- Contact Form UI
+- CSS Modules for scoped styling
+- React Icons
+- Clean Folder Structure
+- Component-Based Architecture
 
-## React Compiler
+## 🛠 Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript (ES6+)
+- CSS Modules
+- React Icons
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+│
+├── components/
+│   ├── Navigation/
+│   ├── Contact/
+│   ├── ContactForm/
+│   └── Button/
+│
+├── App.jsx
+└── App.css
+```
+
+## 📚 Concepts Practiced
+
+- Functional Components
+- Component Reusability
+- Props
+- CSS Modules
+- React Hooks (`useState`)
+- Event Handling
+- State Management
+
+## 📸 Preview
+
+(Add screenshots here)
+
+## ▶️ Run Locally
+
+```bash
+git clone <repository-url>
+
+cd form-project
+
+npm install
+
+npm run dev
+```
+
+## 🎯 Future Improvements
+
+- Form Validation
+- Backend Integration
+- Email API
+- Success/Error Messages
+- Responsive Enhancements
+
+---
+
+Made with ❤️ using React.js
